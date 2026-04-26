@@ -171,9 +171,3 @@ curl http://localhost:5000/docs
 
 **Spam Email Dataset** — 5728 emails, `text` + `spam` columns (1 = spam, 0 = ham).  
 Source: [Kaggle – jackksoncsie/spam-email-dataset](https://www.kaggle.com/datasets/jackksoncsie/spam-email-dataset/data)
-
----
-
-## License
-
-MIT
